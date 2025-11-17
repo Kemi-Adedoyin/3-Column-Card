@@ -1,0 +1,73 @@
+@import url("https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,100..900&family=Lexend+Deca:wght@100..900&display=swap");
+
+:root {
+--Gold-500: hsl(31, 77%, 52%);
+--Cyan-800: hsl(184, 100%, 22%);
+--Green-950: hsl(179, 100%, 13%);
+--Transparent-white: hsla(0, 0%, 100%, 0.75);
+--Gray-100: hsl(0, 0%, 95%);
+
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    padding: 50px 120px;
+}
+.grid-box {
+    padding:  40px;
+    /* height: 340px; */
+}
+.box1 {
+    background-color: var(--Gold-500);
+}
+.box2 {
+    background-color: var(--Cyan-800);
+}
+.box3 {
+    background-color: var(--Green-950);
+}
+h1 {
+    color: var(--Gray-100);
+    font-family: "Big Shoulders";
+    font-weight: 700;
+}
+p {
+    color: var(--Transparent-white);
+    font-family: "Lexend Deca";
+    /* font-weight: 400; */
+    max-width: 90%;
+    font-size: 15px;
+    line-height: 25px;
+}
+
+button {
+    font-family: "Lexend Deca";
+    border: none;
+    background-color: var(--Gray-100);
+    border-radius: 25px;
+    padding: 12px;
+    font-size: 13px;
+    width: 150px;
+    margin-top: 70px;
+}
+button:hover{
+    border: 2px solid white;
+    background: none;
+    color: var(--Gray-100);
+}
+.btn1 {
+    color: var(--Gold-500);
+}
+.btn2 {
+    color: var(--Cyan-800);
+}
+.btn3 {
+    color: var(--Green-950);
+}
+@media(max-width: 50em) {
+    .container {
+        grid-template-columns: 1fr;
+        padding: 12px;
+    }
+}
